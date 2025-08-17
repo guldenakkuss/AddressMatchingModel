@@ -1,0 +1,15 @@
+# Python ile ilgili dosyalar
+__pycache__/
+*.pyc
+
+# Sanal ortam dosyaları
+venv/
+.env
+
+# Veri ve model dosyaları
+data/processed/
+models/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
